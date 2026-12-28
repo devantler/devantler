@@ -19,7 +19,7 @@ MSc in Software Engineering from Denmark, building tools that make Kubernetes de
 
 ### 🎤 Featured Talk
 
-[**KSail — One CLI to create Kubernetes clusters on your laptop or in the cloud and deploy to them with GitOps**](https://youtu.be/Q-Hfn_-B7p8?si=2Uec_kld--fNw3gm)\
+[**KSail — a Kubernetes SDK for Kubernetes development**](https://youtu.be/Q-Hfn_-B7p8?si=2Uec_kld--fNw3gm)\
 KCD Denmark 2024
 
 ---
