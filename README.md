@@ -12,14 +12,14 @@ MSc in Software Engineering from Denmark, building tools that make Kubernetes de
 
 ### What I'm Working On
 
-🛥️ [**KSail**](https://github.com/devantler-tech/ksail) — A Kubernetes SDK for Kubernetes development\
+🛥️ [**KSail**](https://github.com/devantler-tech/ksail) — One CLI to create Kubernetes clusters on your laptop or in the cloud and deploy to them with GitOps\
 ☸️ [**Platform**](https://github.com/devantler-tech/platform) — GitOps-driven Talos Linux Kubernetes platform on Hetzner
 
 ---
 
 ### 🎤 Featured Talk
 
-[**KSail — a Kubernetes SDK for local GitOps development and CI**](https://youtu.be/Q-Hfn_-B7p8?si=2Uec_kld--fNw3gm)\
+[**KSail — One CLI to create Kubernetes clusters on your laptop or in the cloud and deploy to them with GitOps**](https://youtu.be/Q-Hfn_-B7p8?si=2Uec_kld--fNw3gm)\
 KCD Denmark 2024
 
 ---
